@@ -1,0 +1,9 @@
+# Root ignore file. The frontend folder has its own .gitignore from Next.js.
+node_modules/
+.next/
+dist/
+.env
+.env.*
+!.env.example
+.DS_Store
+*.log
